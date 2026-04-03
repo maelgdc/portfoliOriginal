@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio - Maël GARGADENNEC</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="./images/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+    <div class="container">
+        <!-- Section latérale -->
+        <aside class="sidebar">
+            <div class="profile">
+                <img src="./images/Photo-Mael-Gargadennec.png" alt="Ma photo" class="profile-pic">
+                <h1>Maël GARGADENNEC</h1>
+                <p>Développeur / Étudiant en informatique</p>
+                <hr>
+                <ul class="contact">
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>mael.gdc@gamil.com</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <span>+33 6 43 69 97 63 </span>
+                    </li>
+                    <li>
+                        <i class="fab fa-linkedin"></i>
+                        <a href="https://www.linkedin.com/in/mael-gargadennec-8b569927b/">LinkedIn</a>
+                    </li>
+                    <li>
+                        <i class="fab fa-github"></i>
+                        <a href="https://github.com/maelgdc">GitHub</a>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Contenu principal -->
+        <main class="main-content">
+            <!-- Navbar -->
+            <nav class="navbar">
+                <div class="logo">
+                    <div class="logo-circle">MG</div>
+                    <span class="logo-text">Maël GARGADENNEC</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#profil">Mon Profil</a></li>
+                    <li><a href="#parcours-scolaire">Parcours Scolaire</a></li>
+                    <li><a href="#experience-professionnelle">Expérience Professionnelle</a></li>
+                    <li><a href="#competences">Compétences</a></li> <!-- Nouveau lien -->
+                    <li><a href="#projets">Projets</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                </ul>
+            </nav>
+
+            <!-- Section Profil -->
+            <section id="profil" class="section">
+                <h2>Mon Profil</h2>
+                <div class="profile-content">
+                    <p>
+                        Actuellement en formation en <strong>BTS SIO option SLAM</strong>, je me suis réorienté vers
+                        l’informatique après un parcours initial en chimie.
+                        Cette transition reflète ma passion pour les technologies et mon envie de <strong>créer des
+                            solutions innovantes</strong> grâce au développement.
+                    </p>
+                    <p>
+                        Mon parcours atypique m’a appris la <strong>rigueur scientifique</strong> et
+                        l’<strong>adaptabilité</strong>, des atouts que j’applique aujourd’hui dans mes projets
+                        informatiques.
+                        Curieux et polyvalent, j’aime explorer de nouveaux langages et outils pour élargir mes
+                        compétences techniques.
+                    </p>
+                    <p>
+                        En dehors de l’informatique, je m’intéresse à la lecture, au cinéma et à l’histoire – des
+                        passions qui nourrissent ma créativité et mon esprit analytique.
+                    </p>
+                </div>
+
+                <!-- Section Bouton CV -->
+                <section class="section cv-section">
+                    <div class="cv-button-container">
+                        <button id="open-cv" class="cv-button">
+                            <i class="fas fa-file-pdf"></i> Ma formation
+                        </button>
+                    </div>
+                </section>
+
+                <!-- Popup pour la formation -->
+                <div id="cv-modal" class="modal">
+                    <div class="modal-content cv-modal-content">
+                        <span class="close">&times;</span>
+                        <h2>Mon CV</h2>
+                        <div class="cv-pdf-container">
+                            <p>Tu peux <a href="./Plaquette-BTS-2025.pdf" target="_blank" class="download-cv">agrandir</a>.</p>
+                            <!-- Aperçu du PDF (nécessite un embed ou une librairie JS) -->
+                            <iframe src="./Plaquette-BTS-2025.pdf" width="100%" height="500px"
+                                frameborder="0"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section Compétences -->
+            <section id="competences" class="section">
+                <h2>Mes Compétences</h2>
+                <div class="competences-container">
+                    <div class="competence-column">
+                        <!-- Langages -->
+                        <div class="competence-category">
+                            <h3><i class="fas fa-code"></i> Langages</h3>
+                            <ul class="competence-list">
+                                <li>PHP</li>
+                                <li>Python</li>
+                                <li>JavaScript</li>
+                                <li>C#</li>
+                            </ul>
+                        </div>
+
+                        <!-- Langages Web -->
+                        <div class="competence-category">
+                            <h3><i class="fas fa-globe"></i> Langages Web</h3>
+                            <ul class="competence-list">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>Bootstrap</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="competence-column">
+                        <!-- Système -->
+                        <div class="competence-category">
+                            <h3><i class="fas fa-server"></i> Système</h3>
+                            <ul class="competence-list">
+                                <li>Windows</li>
+                                <li>Linux</li>
+                            </ul>
+                        </div>
+
+
+                        <!-- Logiciels -->
+                        <div class="competence-category">
+                            <h3><i class="fas fa-laptop-code"></i> Logiciels</h3>
+                            <ul class="competence-list">
+                                <li>VS Code</li>
+                                <li>Packet Tracer</li>
+                                <li>VirtualBox</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="competence-column">
+                        <!-- Cybersécurité -->
+                        <div class="competence-category">
+                            <h3><i class="fas fa-shield-alt"></i> Cybersécurité</h3>
+                            <ul class="competence-list">
+                                <li>RGPD</li>
+                                <li>ANSSI</li>
+                                <li>CNIL</li>
+                            </ul>
+                        </div>
+
+                        <!-- Data -->
+                        <div class="competence-category">
+                            <h3><i class="fas fa-database"></i> Data</h3>
+                            <ul class="competence-list">
+                                <li>SQL</li>
+                                <li>XML</li>
+                                <li>XSL</li>
+                                <li>JSON</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section Parcours Scolaire -->
+            <section id="parcours-scolaire" class="section">
+                <h2>Parcours Scolaire</h2>
+                <div class="columns-container">
+                    <div class="column">
+                        <div class="education-item">
+                            <h3>BTS - Service Informations aux Organisations (SIO)</h3>
+                            <p class="period">2025 - Maintenant</p>
+                            <p>Le BTS SIO option SLAM forme à la gestion de services informatiques, à la cybersécurité,
+                                et au développement d'applications.</p>
+                            <p class="school">Saint-Louis, Châteaulin</p>
+                            <p class="specialty">Spécialité SLAM</p>
+                        </div>
+
+                        <div class="education-item">
+                            <h3>Pré-MSc Epitech</h3>
+                            <p class="period">2022 - 2023</p>
+                            <p>3ème année d'informatique en alternance accessible avec une licence.</p>
+                            <p class="school">Ecole Epitech - Brest</p>
+                        </div>
+
+                        <div class="education-item">
+                            <h3>Master Chimie et Interfaces avec le Vivant</h3>
+                            <p class="period">2022 - 2023</p>
+                            <p>Master M1 Chimie.</p>
+                            <p class="school">UFR Sciences - Université Bretagne Occidentale - Brest</p>
+                        </div>
+
+
+
+
+                    </div>
+
+                    <div class="column">
+                        <div class="education-item">
+                            <h3>Licence 3 Chimie</h3>
+                            <p class="period">2021 - 2022</p>
+                            <p>Licence de Chimie.</p>
+                            <p class="school">UFR Sciences - Université Bretagne Occidentale - Brest</p>
+                        </div>
+
+                        <div class="education-item">
+                            <h3>PACES</h3>
+                            <p class="period">2017 - 2018</p>
+                            <p>Première Année Commune aux Etudes de Médecine.</p>
+                            <p class="school">UFR Santé - Université Bretagne Occidentale - Brest</p>
+                        </div>
+
+                        <div class="education-item">
+                            <h3>BAC général</h3>
+                            <p class="period">2017</p>
+                            <p>Filière Scientifique spécialité SVT mention Assez Bien.</p>
+                            <p class="school">Lycée Jean-Maris Le Bris - Douarnenez</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section Expérience Professionnelle -->
+            <section id="experience-professionnelle" class="section">
+                <h2>Expérience Professionnelle</h2>
+                <div class="columns-container">
+                    <div class="column">
+                        <div class="experience-item">
+                            <h3>Serveur en crêperie</h3>
+                            <p class="period">Été 2025</p>
+                            <p class="company">Auprès de ma Crêpe - Douarnenez (fermé)</p>
+                        </div>
+
+                        <div class="experience-item">
+                            <h3>Intérimaire en usine agro-alimentaire</h3>
+                            <p class="period">Été-Automne 2024</p>
+                            <p class="company">Maréval / Monique Ranou</p>
+                        </div>
+
+                        <div class="experience-item">
+                            <h3>Barman en restaurant</h3>
+                            <p class="period">Été 22-23-24</p>
+                            <p class="company">À Fleur d’Eau - Douarnenez</p>
+                        </div>
+
+                    </div>
+
+                    <div class="column">
+
+                        <div class="experience-item">
+                            <h3>Vendeur en boutique</h3>
+                            <p class="period">Été 2021</p>
+                            <p class="company">Le Loup Garou Gourmand - Locronan</p>
+                        </div>
+
+                        <div class="experience-item">
+                            <h3>Serveur en crêperie</h3>
+                            <p class="period">Été 2020</p>
+                            <p class="company">Roz Avel - Douarnenez (fermé)</p>
+                        </div>
+
+                        <div class="experience-item">
+                            <h3>Serveur en restaurant</h3>
+                            <p class="period">Été 2019</p>
+                            <p class="company">Le Bigorneau Amoureux</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section Bouton CV -->
+            <section class="section cv-section">
+                <div class="cv-button-container">
+                    <button id="open-cv" class="cv-button">
+                        <i class="fas fa-file-pdf"></i> Voir mon CV
+                    </button>
+                </div>
+            </section>
+
+            <!-- Popup pour le CV -->
+            <div id="cv-modal" class="modal">
+                <div class="modal-content cv-modal-content">
+                    <span class="close">&times;</span>
+                    <h2>Mon CV</h2>
+                    <div class="cv-pdf-container">
+                        <!-- Lien direct vers le PDF (si le popup ne fonctionne pas) -->
+                        <p>Tu peux <a href="./CV Mael Gargadennec.pdf" target="_blank" class="download-cv">agrandir mon
+                                CV </a>.</p>
+                        <!-- Aperçu du PDF (nécessite un embed ou une librairie JS) -->
+                        <iframe src="./CV Mael Gargadennec.pdf" width="100%" height="500px" frameborder="0"></iframe>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <!-- Section Projets -->
+            <section id="projets" class="section">
+                <h2>Mes Projets</h2>
+                <div class="projects-container">
+                    <!-- Carte Projet 1 -->
+                    <div class="project-card">
+                        <h3>Nom du Projet 1</h3>
+                        <p class="project-description">
+                            Brève description du projet (2-3 lignes max).
+                        </p>
+                        <button class="project-button" data-project="1">Voir la documentation</button>
+                    </div>
+
+                    <!-- Carte Projet 2 -->
+                    <div class="project-card">
+                        <h3>Nom du Projet 2</h3>
+                        <p class="project-description">
+                            Brève description du projet (2-3 lignes max).
+                        </p>
+                        <button class="project-button" data-project="2">Voir la documentation</button>
+                    </div>
+
+                    <!-- Ajoute d'autres cartes selon tes projets -->
+                </div>
+            </section>
+
+            <!-- Popup pour la documentation des projets -->
+            <div id="project-modal" class="modal">
+                <div class="modal-content project-modal-content">
+                    <span class="close">&times;</span>
+                    <h2 id="project-modal-title">Nom du Projet</h2>
+                    <p id="project-modal-description">
+                        Description détaillée du projet...
+                    </p>
+                    <div class="project-pdf-container">
+                        <iframe id="project-pdf" src="" width="100%" height="500px" frameborder="0"></iframe>
+                        <p>Tu peux aussi <a id="project-download-link" href="#" target="_blank"
+                                class="download-link">télécharger la documentation</a>.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section Certifications -->
+            <section id="certifications" class="section">
+                <h2>Certifications</h2>
+                <p>Pour plus tard</p>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Me contacter</h3>
+                <div class="contact-links">
+                    <a href="tel:+33643699763"><i class="fas fa-phone"></i> +33 6 43 69 97 63</a>
+                    <a href="mailto:mael.gdc@gamil.com"><i class="fas fa-envelope"></i> mael.gdc@gamil.com</a>
+                    <a href="https://www.linkedin.com/in/mael-gargadennec-8b569927b/"><i class="fab fa-linkedin"></i>
+                        LinkedIn</a>
+                    <a href="https://github.com/maelgdc"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="https://www.instagram.com/mael_dc/" target="_blank"><i class="fab fa-instagram"></i>
+                        Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Maël GARGADENNEC. Tous droits réservés.</p>
+            <!-- Dans le footer -->
+            <div class="legal-link-container">
+                <a href="#" id="open-legal" class="legal-link">Mentions légales</a>
+            </div>
+        </div>
+    </footer>
+    <!-- Popup Mentions Légales -->
+    <div id="legal-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Mentions Légales</h2>
+            <div class="legal-content">
+                <h3>Éditeur du site</h3>
+                <p>
+                    Maël GARGADENNEC<br>
+                    Adresse : 18 Rue Corentin Pérennes Douarnenez 29100<br>
+                    Email : mael.gdc@gmail.com<br>
+                    Téléphone : +33 6 43 69 97 63
+                </p>
+
+                <h3>Hébergement</h3>
+                <p>
+                    Ce site est hébergé par : [Nom de l'hébergeur, ex: GitHub Pages, OVH, etc.]<br>
+                    Adresse : [Adresse de l'hébergeur]
+                </p>
+
+                <h3>Propriété intellectuelle</h3>
+                <p>
+                    L'ensemble de ce site relève de la législation française et internationale sur le droit d'auteur et
+                    la propriété intellectuelle.
+                    Tous les droits de reproduction sont réservés, y compris pour les documents téléchargeables et les
+                    représentations iconographiques et photographiques.
+                </p>
+
+                <h3>Données personnelles</h3>
+                <p>
+                    Aucune donnée personnelle n'est collectée sur ce site.
+                    Pour toute question concernant vos droits, vous pouvez me contacter via l'email indiqué ci-dessus.
+                </p>
+
+                <h3>Crédits</h3>
+                <p>
+                    Les icônes utilisées proviennent de <a href="https://fontawesome.com/" target="_blank">Font
+                        Awesome</a>.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bouton "Retour en haut" -->
+    <button id="back-to-top" class="back-to-top" title="Retour en haut">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+</body>
+
+</html>
