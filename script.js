@@ -98,13 +98,88 @@ const projectDownloadLink = document.getElementById("project-download-link");
 // Données des projets (à adapter avec tes projets réels)
 const projectsData = [
     {
-        title: "Nom du Projet 1",
-        description: "Description détaillée du projet 1...",
-        pdfUrl: "chemin/vers/projet1.pdf",
-        downloadUrl: "chemin/vers/projet1.pdf"
+        title: "Installation Linux Dual Disk",
+        description: `
+        <h4>Contexte</h4>
+        <p>
+            Ce projet, réalisé dans le cadre de mon <strong>BTS SIO SLAM</strong> au Lycée Saint-Louis (Châteaulin),
+            avait pour objectif d'installer et configurer un système Linux sur une architecture hybride
+            <strong>SSD/HDD</strong>, tout en sécurisant l'accès distant via SSH.
+        </p>
+
+        <h4>Objectifs principaux</h4>
+        <ul>
+            <li>Installer un SSD supplémentaire et étendre la RAM (de 8 Go à 16 Go).</li>
+            <li>Configurer un partitionnement optimisé :
+                <ul>
+                    <li><strong>SSD</strong> : Système (/) et partition EFI (/boot/efi).</li>
+                    <li><strong>HDD</strong> : Stockage utilisateur (/home).</li>
+                </ul>
+            </li>
+            <li>Configurer le réseau avec une IP statique via Netplan.</li>
+            <li>Déployer et sécuriser un serveur SSH pour l'administration à distance.</li>
+            <li>Tester les performances (CPU, RAM, disques, réseau) avec des outils dédiés.</li>
+        </ul>
+
+        <h4>Étapes clés</h4>
+        <ol>
+            <li>
+                <strong>Préparation matérielle</strong> :
+                <ul>
+                    <li>Ajout d'un SSD <em>Samsung 870 EVO 250 Go</em> et extension de la RAM.</li>
+                    <li>Réinitialisation du mot de passe BIOS via le jumper de la carte mère.</li>
+                    <li>Configuration du boot depuis une clé USB Lubuntu.</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Installation et partitionnement</strong> :
+                <ul>
+                    <li>Suppression des partitions existantes et création de nouvelles partitions optimisées.</li>
+                    <li>Installation de Lubuntu avec une configuration minimale.</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Configuration réseau et SSH</strong> :
+                <ul>
+                    <li>Attribution d'une IP statique (<code>10.29.199.5</code>) et configuration DNS.</li>
+                    <li>Installation et sécurisation du serveur SSH pour un accès distant.</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Tests de performance</strong> :
+                <ul>
+                    <li>Benchmark CPU/RAM avec <code>stress-ng</code> et <code>sysbench</code>.</li>
+                    <li>Mesure des performances disque avec <code>fio</code>.</li>
+                    <li>Test du débit réseau avec <code>iperf3</code>.</li>
+                </ul>
+            </li>
+        </ol>
+
+        <h4>Compétences acquises</h4>
+        <ul>
+            <li>Maîtrise du <strong>partitionnement avancé</strong> sous Linux.</li>
+            <li>Configuration réseau avec <strong>Netplan</strong> et gestion des IP statiques.</li>
+            <li>Déploiement et sécurisation d'un <strong>serveur SSH</strong>.</li>
+            <li>Utilisation d'outils de benchmark (<code>sysbench</code>, <code>fio</code>, <code>iperf3</code>).</li>
+            <li>Résolution de problèmes matériels (réinitialisation BIOS, gestion des disques).</li>
+        </ul>
+
+        <h4>Résultats et conclusions</h4>
+        <p>
+            Ce projet m'a permis de comprendre l'importance d'une <strong>architecture disque optimisée</strong>
+            pour les performances système, ainsi que les bonnes pratiques pour sécuriser un accès distant.
+            Les tests de performance ont confirmé l'intérêt d'utiliser un SSD pour le système et un HDD pour le stockage.
+        </p>
+        <p>
+            Une expérience enrichissante, complémentaire aux notions vues en <strong>SISR</strong>,
+            notamment pour l'administration système et réseau.
+        </p>
+    `,
+        pdfUrl: "./images/MaëlGARGADENNEC-DocumentationTechnique.pdf",
+        downloadUrl: "./images/MaëlGARGADENNEC-DocumentationTechnique.pdf"
     },
     {
-        title: "Nom du Projet 2",
+        title: "A suivre",
         description: "Description détaillée du projet 2...",
         pdfUrl: "chemin/vers/projet2.pdf",
         downloadUrl: "chemin/vers/projet2.pdf"
@@ -119,7 +194,7 @@ projectButtons.forEach(button => {
         const project = projectsData[projectId - 1];
 
         projectModalTitle.textContent = project.title;
-        projectModalDescription.textContent = project.description;
+        projectModalDescription.innerHTML = project.description;
         projectPdf.src = project.pdfUrl;
         projectDownloadLink.href = project.downloadUrl;
 
