@@ -118,6 +118,24 @@ backToTopButton.addEventListener("click", function() {
 });
 
 // Gestion des popups de projets
+const projectContainer = document.getElementById("project-container");
+const cardData=[
+    {
+        title: "Installation Linux Dual Disk",
+        mini_description: `<p>
+        Ce projet, réalisé dans le cadre de mon <strong>BTS SIO SLAM</strong> au Lycée Saint-Louis (Châteaulin),
+        avait pour objectif d'installer et configurer un système Linux sur une architecture hybride
+        <strong>SSD/HDD</strong>, tout en sécurisant l'accès distant via SSH.</p>`    
+    },
+    {
+        title: "Nom du Projet",
+        mini_description: ` Brève description du projet`    
+    }
+]
+
+
+
+
 const projectModal = document.getElementById("project-modal");
 const projectButtons = document.querySelectorAll(".project-button");
 const closeProjectModal = document.querySelector("#project-modal .close");
@@ -217,6 +235,8 @@ const projectsData = [
     }
     // Ajoute d'autres projets ici
 ];
+
+
 
 // Ouvre le popup du projet
 projectButtons.forEach(button => {
