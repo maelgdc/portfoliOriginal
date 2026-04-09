@@ -314,6 +314,80 @@ body {
     }
 }
 
+/* Section form */
+.form-section {
+    text-align: center;
+    padding: 1rem 0;
+}
+
+.form-button-container {
+    display: flex;
+    justify-content: center;
+}
+
+.form-button {
+    background-color: var(--bleu-fonce);
+    color: var(--blanc);
+    border: none;
+    padding: 0.8rem 1.5rem;
+    font-size: 1.1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-button:hover {
+    background-color: var(--bleu-leger);
+    transform: translateY(-2px);
+}
+
+.form-button i {
+    font-size: 1.2rem;
+}
+
+/* Popup form */
+.form-modal-content {
+    max-width: 900px;
+    padding: 1.5rem;
+}
+
+.form-pdf-container {
+    margin-top: 1rem;
+}
+
+.form-pdf-container iframe {
+    width: 100%;
+    height: 500px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.download-form {
+    color: var(--bleu-fonce);
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.download-form:hover {
+    color: var(--bleu-leger);
+}
+
+/* Responsive pour le popup form */
+@media (max-width: 768px) {
+    .form-modal-content {
+        width: 95%;
+        padding: 1rem;
+    }
+
+    .form-pdf-container iframe {
+        height: 350px;
+    }
+}
+
 /* Conteneur des compétences */
 .competences-container {
     display: flex;

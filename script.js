@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", function() {
     // Récupère les éléments
     const modal = document.getElementById("legal-modal");
     const openLegal = document.getElementById("open-legal");
-    const closeBtn = document.querySelector(".close");
+    const closeBtn = document.querySelector("#legal-modal .close");
 
     // Ouvre le popup des mentions légales
     if (openLegal) {
@@ -52,19 +52,50 @@ const cvModal = document.getElementById("cv-modal");
 const openCvButton = document.getElementById("open-cv");
 const closeCvButton = document.querySelector("#cv-modal .close");
 
-if (openCvButton) {
-    openCvButton.addEventListener("click", function() {
-        cvModal.style.display = "block";
-        document.body.style.overflow = "hidden";
-    });
-}
+// Ouvre le popup du CV
+openCvButton.addEventListener("click", function() {
+    cvModal.style.display = "block";
+    document.body.style.overflow = "hidden";
+});
 
-if (closeCvButton) {
-    closeCvButton.addEventListener("click", function() {
+// Ferme le popup
+closeCvButton.addEventListener("click", function() {
+    cvModal.style.display = "none";
+    document.body.style.overflow = "auto";
+});
+
+// Ferme si on clique en dehors
+window.addEventListener("click", function(e) {
+    if (e.target === cvModal) {
         cvModal.style.display = "none";
         document.body.style.overflow = "auto";
-    });
-}
+    }
+});
+
+// Gestion du popup form
+const formModal = document.getElementById("form-modal");
+const openformButton = document.getElementById("open-form");
+const closeformButton = document.querySelector("#form-modal .close");
+
+// Ouvre le popup du form
+openformButton.addEventListener("click", function() {
+    formModal.style.display = "block";
+    document.body.style.overflow = "hidden";
+});
+
+// Ferme le popup
+closeformButton.addEventListener("click", function() {
+    formModal.style.display = "none";
+    document.body.style.overflow = "auto";
+});
+
+// Ferme si on clique en dehors
+window.addEventListener("click", function(e) {
+    if (e.target === formModal) {
+        formModal.style.display = "none";
+        document.body.style.overflow = "auto";
+    }
+});
 
 // Bouton "Retour en haut"
 const backToTopButton = document.getElementById("back-to-top");
