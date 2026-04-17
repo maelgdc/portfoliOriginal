@@ -855,3 +855,129 @@ body {
         font-size: 0.85rem;
     }
 }
+
+/* Bouton pour ouvrir le popup de contact */
+.contact-button-container {
+    text-align: center;
+    margin: 1.5rem 0;
+}
+
+.contact-button {
+    background-color: var(--bleu-fonce);
+    color: var(--blanc);
+    border: none;
+    padding: 0.8rem 1.5rem;
+    font-size: 1.1rem;
+    border-radius: 50px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.contact-button:hover {
+    background-color: var(--bleu-leger);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.contact-button i {
+    font-size: 1.1rem;
+}
+
+/* Popup de contact */
+.contact-modal-content {
+    max-width: 600px;
+    padding: 2rem;
+}
+
+.contact-modal-content h2 {
+    color: var(--bleu-fonce);
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+/* Formulaire dans le popup */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.contact-form .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.contact-form label {
+    color: #555;
+    font-weight: 500;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--bleu-fonce);
+    outline: none;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Bouton d'envoi dans le popup */
+.submit-button {
+    background-color: var(--bleu-fonce);
+    color: var(--blanc);
+    border: none;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 50px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+    margin-top: 0.5rem;
+    align-self: flex-end;
+}
+
+.submit-button:hover {
+    background-color: var(--bleu-leger);
+    transform: translateY(-2px);
+}
+
+.submit-button i {
+    font-size: 1rem;
+}
+
+/* Champ caché pour Netlify */
+.hidden {
+    display: none;
+}
+
+/* Responsive pour le popup */
+@media (max-width: 768px) {
+    .contact-modal-content {
+        width: 90%;
+        padding: 1.5rem;
+    }
+
+    .submit-button {
+        align-self: stretch;
+        justify-content: center;
+    }
+}

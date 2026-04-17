@@ -310,3 +310,37 @@ window.addEventListener("click", function (e) {
         document.body.style.overflow = "auto";
     }
 });
+
+// Gestion du popup de contact
+const contactModal = document.getElementById("contact-modal");
+const openContactButton = document.getElementById("open-contact");
+const closeContactButton = document.querySelector("#contact-modal .close");
+
+// Ouvre le popup de contact
+openContactButton.addEventListener("click", function() {
+    contactModal.style.display = "block";
+    document.body.style.overflow = "hidden";
+});
+
+// Ferme le popup
+closeContactButton.addEventListener("click", function() {
+    contactModal.style.display = "none";
+    document.body.style.overflow = "auto";
+});
+
+// Ferme si on clique en dehors
+window.addEventListener("click", function(e) {
+    if (e.target === contactModal) {
+        contactModal.style.display = "none";
+        document.body.style.overflow = "auto";
+    }
+});
+
+// Confirmation après envoi du formulaire
+document.querySelector('form[name="contact"]').addEventListener('submit', function(e) {
+    setTimeout(function() {
+        alert("Merci pour votre message ! Je vous répondrai dès que possible.");
+        contactModal.style.display = "none";
+        document.body.style.overflow = "auto";
+    }, 500);
+});
