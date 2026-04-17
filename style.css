@@ -93,6 +93,7 @@ body {
     flex: 1;
     padding: 4rem; /* Marge interne augmentée à 4rem */
     background-color: var(--blanc);
+    width: 75vw;
 }
 
 
@@ -143,10 +144,11 @@ body {
 .nav-links {
     display: flex;
     list-style: none;
-    gap: 1.5rem; /* Espacement entre les liens */
+    gap: 1.2rem; /* Espacement entre les liens */
     margin: 0;
     padding: 0;
     align-items: center; /* Alignement vertical des liens */
+    flex-wrap: wrap;
 }
 
 .nav-links a {
